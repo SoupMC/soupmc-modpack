@@ -1,11 +1,4 @@
-Install guide for Discord (EN). Each block between the `<!-- MSG n -->` lines is ONE message
-(2000 characters max, checked by `tools/check_discord.py`). Copy only the content, not the marker line.
-
-Links point to `https://github.com/SoupMC/soupmc-modpack/releases/latest/download/<file>` (version-less names, always
-the newest version, published by `tools/publish_release.py`). They don't change between versions.
-
-Still to fill in (the owner decides):
-- `{{CANAL_TICKET}}` = ticket channel (e.g. `<#channel-id>`)
+Discord install guide (EN). Each block between `<!-- MSG n -->` lines is ONE Discord message. Copy only the content, not the marker line.
 
 <!-- MSG 1 -->
 # :crossed_swords: SoupMC PvP: client mod pack
@@ -238,7 +231,7 @@ Send this file when you ask for help.
 - **Amethyst iOS:** **Files** app → **On My iPhone** → **Amethyst**, profile folder → `logs`.
 
 ## :tickets: Getting help
-Open a ticket in {{CANAL_TICKET}} with:
+Open a ticket in <#1557124782942724217> with:
 1. Your launcher and whether it's **PC, Android or iPhone** (and the phone model).
 2. Which file from the pack you used.
 3. A screenshot of the error.
