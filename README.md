@@ -48,6 +48,12 @@ Os links abaixo sempre baixam a versão mais nova.
 
 Também vem a **SoupMC na lista de servidores** e o **placar igual ao do Lunar** já configurado.
 
+### Texturas
+
+Os pacotes já trazem **15 texturas de PvP** na pasta `resourcepacks`, otimizadas sem mudar o visual: sem lixo de autoria, sem o céu duplicado e sem texturas gigantes que travam placa fraca e celular. Para usar: **Opções → Pacotes de recursos**, passe a que quiser para a direita e clique em **Concluído**. A textura do servidor da SoupMC carrega por cima.
+
+Para baixar separado: [todas juntas](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-Texturas.zip) ou uma por uma: [Defaultzada](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/defaultzada.zip) · [Lovers Rock](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/lovers-rock.zip) · [Fault](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/fault.zip) · [v1tor 2025](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/v1tor-2025.zip) · [1x3](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/1x3.zip) · [2face](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/2face.zip) · [CopaMush](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/copamush.zip) · [ZRP 2.0](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/zrp-2.zip) · [Zepphyre Revamp](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/zepphyre-revamp.zip) · [Default Yukirito](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/default-yukirito.zip) · [fwck rose](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/fwck-rose.zip) · [grillz](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/grillz.zip) · [qq blue win](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/qq-blue-win.zip) · [sorrows](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/sorrows.zip) · [zph](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/zph.zip). Coloque o `.zip` (sem descompactar) em **Opções → Pacotes de recursos → Abrir pasta de pacotes**.
+
 ### Teclas principais
 
 | Tecla | O que faz |
