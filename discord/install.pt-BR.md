@@ -45,7 +45,7 @@ Guia completo: <https://github.com/SoupMC/soupmc-modpack>
 - **Fold Craft Launcher (FCL)** → `.mrpack` do celular
 - **Mojo Launcher (o "MJ Launcher")** → `.mrpack` do celular
 - **Amethyst** → `.mrpack` do celular
-- **PojavLauncher** → foi descontinuado e não roda o 1.21.11. Troque por um dos acima
+- **PojavLauncher** → foi descontinuado e não roda a 1.21.11. Troque por um dos acima
 
 **:apple: iPhone / iPad**
 - **Amethyst iOS** → pasta mods `.zip` do celular (manual)
@@ -140,9 +140,9 @@ O Badlion não aceita mods Fabric próprios. Use o Modrinth App ou o Prism.
 # :iphone: Android
 **Antes de tudo, vale para todos os launchers:**
 - **Importe o arquivo pelo próprio launcher.** Desde o Android 11 os gerenciadores de arquivos (inclusive o Files do Google) não entram em `Android/data`, então copiar mods à mão é difícil.
-- **Renderizador:** **Freedreno/Turnip** (celular com Snapdragon/Adreno) ou **Zink** (Kopper Zink nos Mali). Os dois foram testados e funcionam. **MobileGlues** e **LTW** também rodam o 1.21.11. **Não use GL4ES / Holy GL4ES** (só vai até o 1.21.4, tela preta ou crash).
+- **Renderizador:** **Freedreno/Turnip** (celular com Snapdragon/Adreno) ou **Zink** (Kopper Zink nos Mali). Os dois foram testados e funcionam. **MobileGlues** e **LTW** também rodam a 1.21.11. **Não use GL4ES / Holy GL4ES** (só vai até a 1.21.4, tela preta ou crash).
 - **Memória:** 3 GB para o jogo (4 GB se o celular tiver 8 GB ou mais). Deixe pelo menos 2 GB para o Android.
-- **Java 21** (o launcher escolhe sozinho para o 1.21.11).
+- **Java 21** (o launcher escolhe sozinho para a 1.21.11).
 - Precisa abrir a pasta do jogo? Use o botão de pasta/arquivos do launcher, ou o app **Arquivos** do sistema (o launcher aparece no menu lateral), ou o **MT Manager**.
 
 ## Zalith Launcher 2 :star: (recomendado)
@@ -179,7 +179,7 @@ Arquivo: [SoupMC-Pojav .mrpack](https://github.com/SoupMC/soupmc-modpack/release
 
 <!-- MSG 9 -->
 ## PojavLauncher
-O PojavLauncher foi **descontinuado** e não roda o 1.21.11. Instale o **Zalith Launcher 2**, o **Amethyst** ou o **Mojo** e siga a seção dele.
+O PojavLauncher foi **descontinuado** e não roda a 1.21.11. Instale o **Zalith Launcher 2**, o **Amethyst** ou o **Mojo** e siga a seção dele.
 
 ## :video_game: Controles por toque (opcional)
 O zip do celular ([pasta mods .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-Pojav.zip)) traz `extras/controles-HG-PvP.json`: o layout padrão com mais 6 botões (`Q`, `Z`, `F`, `P`, `;` e `` ` ``: dropar, dropar o pack, Perspective, CPS, criar waypoint e abrir os waypoints).
@@ -203,7 +203,7 @@ O Fabric Loader está velho. O pacote pede **0.20.1 ou mais novo**.
 - **Prism / MultiMC:** instância → **Editar** → **Versão** → selecione Fabric Loader → **Mudar versão** → 0.20.1.
 - **Launcher oficial:** rode o Fabric Installer de novo com o loader 0.20.1 e use o perfil novo.
 - **Celular:** importe o `.mrpack` de novo (ele já pede o 0.20.1). Se criou o perfil à mão, escolha o loader manualmente.
-- Também aparece se você **misturou** arquivos de PC, celular ou Lunar, ou deixou mods antigos do 1.8.9 na pasta. Apague a pasta `mods` e copie de novo.
+- Também aparece se você **misturou** arquivos de PC, celular ou Lunar, ou deixou mods antigos da 1.8.9 na pasta. Apague a pasta `mods` e copie de novo.
 
 **O jogo fecha ao abrir / tela preta no celular**
 1. Troque o renderizador (Freedreno ou Zink primeiro). GL4ES não serve.

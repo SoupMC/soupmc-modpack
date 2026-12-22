@@ -38,8 +38,8 @@ Os links abaixo sempre baixam a versão mais nova.
 
 | Grupo | Mods | PC | Celular | Lunar |
 |---|---|---|---|---|
-| HG/PvP (ports do 1.8.9) | HitDelayFix, BetterDrop, Dropstack, FastChat, FastRecraft, Command Hotkeys, Hide Item Name | sim | sim | sim |
-| HUD e visual (ports do 1.8.9) | Perspective, CPS Display, DJTastyMod (FPS e coordenadas), ArmorStatusHUD, StatusEffectHUD, Sidebar Mod (placar igual ao do Lunar), Block Overlay, Waypoints, Nick Hider, Full Bright | sim | sim | o Lunar já tem |
+| HG/PvP (ports da 1.8.9) | HitDelayFix, BetterDrop, Dropstack, FastChat, FastRecraft, Command Hotkeys, Hide Item Name | sim | sim | sim |
+| HUD e visual (ports da 1.8.9) | Perspective, CPS Display, DJTastyMod (FPS e coordenadas), ArmorStatusHUD, StatusEffectHUD, Sidebar Mod (placar igual ao do Lunar), Block Overlay, Waypoints, Nick Hider, Full Bright | sim | sim | o Lunar já tem |
 | Inventário | Old Inventory, Fast Collect (no celular, adaptado para toque) | sim | sim | sim |
 | Polyfrost | OneConfig, VanillaHUD, PolySprint, PolyTime, OverflowAnimations | sim | sim | o Lunar já tem |
 | Desempenho | Sodium, Lithium, FerriteCore, Entity Culling, ImmediatelyFast (só PC) | sim | sim | o Lunar já tem |
@@ -66,7 +66,7 @@ Para baixar separado: [todas juntas](https://github.com/SoupMC/soupmc-modpack/re
 | **Right Shift** | menu da Polyfrost (OneConfig) |
 
 Na primeira vez que o jogo abre, o Perspective tira o **F** de "trocar item de mão" e o CPS Display tira o **P** de
-"Interações sociais" (como no 1.8.9). Para ter essas funções de volta, ponha outra tecla em *Opções → Controles*.
+"Interações sociais" (como na 1.8.9). Para ter essas funções de volta, ponha outra tecla em *Opções → Controles*.
 Comandos de cada mod: `LEIA-ME-mods.md` dentro do zip.
 
 ## Qual arquivo usar
@@ -85,7 +85,7 @@ Comandos de cada mod: `LEIA-ME-mods.md` dentro do zip.
 | Feather (agora Dawn) | `SoupMC-PC.mrpack` | [Feather](#feather-agora-dawn) |
 | Badlion | não aceita mods Fabric, use outro launcher | [Badlion](#badlion) |
 | Android: Zalith Launcher 2 (recomendado), Amethyst, Mojo, FCL | `SoupMC-Pojav.mrpack` | [Android](#android) |
-| PojavLauncher | descontinuado, não roda o 1.21.11 | [PojavLauncher](#pojavlauncher) |
+| PojavLauncher | descontinuado, não roda a 1.21.11 | [PojavLauncher](#pojavlauncher) |
 | iPhone / iPad (Amethyst iOS) | `SoupMC-Pojav.zip` (manual) | [iPhone / iPad](#iphone--ipad-amethyst-ios) |
 
 ## PC
@@ -180,9 +180,9 @@ O Badlion não aceita mods Fabric próprios. Use o Modrinth App ou o Prism.
 #### Antes de tudo, vale para todos os launchers:
 
 - **Importe o arquivo pelo próprio launcher.** Desde o Android 11 os gerenciadores de arquivos (inclusive o Files do Google) não entram em `Android/data`, então copiar mods à mão é difícil.
-- **Renderizador:** **Freedreno/Turnip** (celular com Snapdragon/Adreno) ou **Zink** (Kopper Zink nos Mali). Os dois foram testados e funcionam. **MobileGlues** e **LTW** também rodam o 1.21.11. **Não use GL4ES / Holy GL4ES** (só vai até o 1.21.4, tela preta ou crash).
+- **Renderizador:** **Freedreno/Turnip** (celular com Snapdragon/Adreno) ou **Zink** (Kopper Zink nos Mali). Os dois foram testados e funcionam. **MobileGlues** e **LTW** também rodam a 1.21.11. **Não use GL4ES / Holy GL4ES** (só vai até a 1.21.4, tela preta ou crash).
 - **Memória:** 3 GB para o jogo (4 GB se o celular tiver 8 GB ou mais). Deixe pelo menos 2 GB para o Android.
-- **Java 21** (o launcher escolhe sozinho para o 1.21.11).
+- **Java 21** (o launcher escolhe sozinho para a 1.21.11).
 - Precisa abrir a pasta do jogo? Use o botão de pasta/arquivos do launcher, ou o app **Arquivos** do sistema (o launcher aparece no menu lateral), ou o **MT Manager**.
 
 ### Zalith Launcher 2 (recomendado)
@@ -221,7 +221,7 @@ Arquivo: [SoupMC-Pojav .mrpack](https://github.com/SoupMC/soupmc-modpack/release
 > Se o seu launcher não abrir o `.mrpack`, tente o [CurseForge .zip do celular](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-Pojav-curseforge.zip).
 
 ### PojavLauncher
-O PojavLauncher foi **descontinuado** e não roda o 1.21.11. Instale o **Zalith Launcher 2**, o **Amethyst** ou o **Mojo** e siga a seção dele.
+O PojavLauncher foi **descontinuado** e não roda a 1.21.11. Instale o **Zalith Launcher 2**, o **Amethyst** ou o **Mojo** e siga a seção dele.
 
 ### Controles por toque (opcional)
 O zip do celular ([pasta mods .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-Pojav.zip)) traz `extras/controles-HG-PvP.json`: o layout padrão com mais 6 botões (`Q`, `Z`, `F`, `P`, `;` e `` ` ``: dropar, dropar o pack, Perspective, CPS, criar waypoint e abrir os waypoints).
@@ -248,7 +248,7 @@ O Fabric Loader está velho. O pacote pede **0.20.1 ou mais novo**.
 - **Prism / MultiMC:** instância → **Editar** → **Versão** → selecione Fabric Loader → **Mudar versão** → 0.20.1.
 - **Launcher oficial:** rode o Fabric Installer de novo com o loader 0.20.1 e use o perfil novo.
 - **Celular:** importe o `.mrpack` de novo (ele já pede o 0.20.1). Se criou o perfil à mão, escolha o loader manualmente.
-- Também aparece se você **misturou** arquivos de PC, celular ou Lunar, ou deixou mods antigos do 1.8.9 na pasta. Apague a pasta `mods` e copie de novo.
+- Também aparece se você **misturou** arquivos de PC, celular ou Lunar, ou deixou mods antigos da 1.8.9 na pasta. Apague a pasta `mods` e copie de novo.
 
 #### O jogo fecha ao abrir / tela preta no celular
 
@@ -295,9 +295,9 @@ Cada release traz o `SHA256SUMS.txt`. No Windows: `certutil -hashfile SoupMC-PC.
 
 O pacote é distribuído com **autorização dos autores** dos mods.
 
-- **Daarkey**: ports dos mods de HG/PvP do 1.8.9 para o 1.21.11, Full Bright, Hide Item Name, controles por toque e a
+- **Daarkey**: ports dos mods de HG/PvP da 1.8.9 para a 1.21.11, Full Bright, Hide Item Name, controles por toque e a
   adaptação do Fast Collect para o celular.
-- Autores dos mods originais do 1.8.9: Ghast (HitDelayFix), powns (BetterDrop, créditos do Block Overlay), periodic
+- Autores dos mods originais da 1.8.9: Ghast (HitDelayFix), powns (BetterDrop, créditos do Block Overlay), periodic
   (Dropstack), cinque (FastChat, Waypoints), Fyu (Waypoints, DJTastyMod), Stenox (FastRecraft), canelex (Perspective Mod),
   Dams4K (CPS Display), The_BloodHound e OFP (DJTastyMod), bspkrs (ArmorStatusHUD, StatusEffectHUD), revamp (Sidebar
   Mod), Aycy (Block Overlay), dgb (Command Hotkeys), Sk1er LLC (Nick Hider).
