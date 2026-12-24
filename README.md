@@ -2,7 +2,7 @@
 
 **Português** · [Español](README.es.md) · [English](README.en.md)
 
-Os mods de HG do **1.8.9** no Minecraft **1.21.11**, prontos para jogar na **SoupMC** (`soupmc.com`). Três variantes:
+Os mods de HG do **1.8.9** no Minecraft **1.21.11**, prontos para jogar no **SoupMC** (`soupmc.com`). Três variantes:
 **PC**, **celular** (Android e iPhone) e **Lunar Client**.
 
 Este repositório serve só para os **downloads** (aba [Releases](https://github.com/SoupMC/soupmc-modpack/releases)) e
@@ -46,11 +46,11 @@ Os links abaixo sempre baixam a versão mais nova.
 | Outros | Fabric API, Mod Menu, YetAnotherConfigLib, Skyboxify, Organize, Podium (só celular) | sim | sim | parte |
 | Opcionais | Iris (shaders, só PC) e Dynamic FPS | desativados | Dynamic FPS desativado | - |
 
-Também vem a **SoupMC na lista de servidores** e o **placar igual ao do Lunar** já configurado.
+Também vem o **SoupMC na lista de servidores** e o **placar igual ao do Lunar** já configurado.
 
 ### Texturas
 
-Os pacotes já trazem **15 texturas de PvP** na pasta `resourcepacks`, otimizadas sem mudar o visual: sem lixo de autoria, sem o céu duplicado e sem texturas gigantes que travam placa fraca e celular. Para usar: **Opções → Pacotes de recursos**, passe a que quiser para a direita e clique em **Concluído**. A textura do servidor da SoupMC carrega por cima.
+Os pacotes já trazem **15 texturas de PvP** na pasta `resourcepacks`, otimizadas sem mudar o visual: sem lixo de autoria, sem o céu duplicado e sem texturas gigantes que travam placa fraca e celular. Para usar: **Opções → Pacotes de recursos**, passe a que quiser para a direita e clique em **Concluído**. A textura do servidor do SoupMC carrega por cima.
 
 Para baixar separado: [todas juntas](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-Texturas.zip) ou uma por uma: [Defaultzada](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/defaultzada.zip) · [Lovers Rock](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/lovers-rock.zip) · [Fault](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/fault.zip) · [v1tor 2025](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/v1tor-2025.zip) · [1x3](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/1x3.zip) · [2face](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/2face.zip) · [CopaMush](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/copamush.zip) · [ZRP 2.0](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/zrp-2.zip) · [Zepphyre Revamp](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/zepphyre-revamp.zip) · [Default Yukirito](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/default-yukirito.zip) · [fwck rose](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/fwck-rose.zip) · [grillz](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/grillz.zip) · [qq blue win](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/qq-blue-win.zip) · [sorrows](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/sorrows.zip) · [zph](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/zph.zip). Coloque o `.zip` (sem descompactar) em **Opções → Pacotes de recursos → Abrir pasta de pacotes**.
 
@@ -94,7 +94,7 @@ Arquivo: [SoupMC-PC .mrpack](https://github.com/SoupMC/soupmc-modpack/releases/l
 1. Baixe e instale o [Modrinth App](https://modrinth.com/app).
 2. Clique no **+** (criar instância) e escolha **importar de arquivo**.
 3. Selecione o `.mrpack`. O app instala o Minecraft 1.21.11, o Fabric 0.20.1, o Java e todos os mods sozinho.
-4. Clique em **Jogar**. A SoupMC já está na lista de servidores.
+4. Clique em **Jogar**. O SoupMC já está na lista de servidores.
 
 > Para usar Iris ou Dynamic FPS, ative na aba de mods da instância.
 
@@ -258,7 +258,7 @@ O Fabric Loader está velho. O pacote pede **0.20.1 ou mais novo**.
 
 #### O pacote de texturas do servidor não carrega
 
-- Na lista de servidores, selecione a SoupMC → **Editar** → **Pacotes de recursos do servidor: Ativado**. Entre de novo e aceite o download.
+- Na lista de servidores, selecione o SoupMC → **Editar** → **Pacotes de recursos do servidor: Ativado**. Entre de novo e aceite o download.
 - No celular, packs muito pesados passam do limite da placa de vídeo. Teste sem outros resource packs ativos e com distância de renderização 6 a 8.
 
 **Tela de configuração da Polyfrost em branco (Right Shift)** no celular: os mods funcionam, só essa tela falha em alguns aparelhos.
@@ -277,7 +277,7 @@ Mande esse arquivo quando pedir ajuda.
 - **Amethyst iOS:** app **Arquivos** → **Neste iPhone** → **Amethyst**, pasta do perfil → `logs`.
 
 ### Pedir ajuda
-Abra um ticket no Discord da SoupMC com:
+Abra um ticket no Discord do SoupMC com:
 1. Launcher e se é **PC, Android ou iPhone** (e o modelo do celular).
 2. Qual arquivo do pacote você usou.
 3. Print do erro.
@@ -307,5 +307,5 @@ O pacote é distribuído com **autorização dos autores** dos mods.
   **malte0811**: FerriteCore. **juliand665**: Dynamic FPS. **isXander**: YetAnotherConfigLib. **TerraformersMC**: Mod
   Menu. **FabricMC**: Fabric API e Fabric Language Kotlin. E os autores de Skyboxify, Organize e Podium.
 
-Os mods de terceiros continuam sob as licenças dos seus autores. Minecraft é marca da Mojang/Microsoft. A SoupMC não
+Os mods de terceiros continuam sob as licenças dos seus autores. Minecraft é marca da Mojang/Microsoft. O SoupMC não
 tem relação com a Mojang.

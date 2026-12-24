@@ -2,11 +2,11 @@ Guia de instalação para o Discord (PT-BR). Cada bloco entre as linhas `<!-- MS
 
 <!-- MSG 1 -->
 # :crossed_swords: SoupMC PvP: pacote de mods do cliente
-Os mods de HG do **1.8.9** no Minecraft **1.21.11**, prontos para jogar na SoupMC.
+Os mods de HG do **1.8.9** no Minecraft **1.21.11**, prontos para jogar no SoupMC.
 
 **O que vem no pacote**
 - **Mods de HG/PvP:** HitDelayFix, BetterDrop, Dropstack, FastChat, FastRecraft, Command Hotkeys, Perspective, CPS Display, DJTastyMod (FPS e coordenadas), ArmorStatusHUD, StatusEffectHUD, Block Overlay, Waypoints, Nick Hider, Full Bright, Old Inventory, Fast Collect
-- **Placar igual ao do Lunar** (Sidebar Mod já configurado) e a **SoupMC na lista de servidores**
+- **Placar igual ao do Lunar** (Sidebar Mod já configurado) e o **SoupMC na lista de servidores**
 - **Polyfrost:** VanillaHUD, PolySprint, PolyTime, OverflowAnimations
 - **Desempenho:** Sodium, Lithium, ImmediatelyFast, FerriteCore, Entity Culling
 - **Opcionais no PC:** Iris (shaders) e Dynamic FPS
@@ -59,7 +59,7 @@ Arquivo: [SoupMC-PC .mrpack](https://github.com/SoupMC/soupmc-modpack/releases/l
 1. Baixe e instale o [Modrinth App](https://modrinth.com/app).
 2. Clique no **+** (criar instância) e escolha **importar de arquivo**.
 3. Selecione o `.mrpack`. O app instala o Minecraft 1.21.11, o Fabric 0.20.1, o Java e todos os mods sozinho.
-4. Clique em **Jogar**. A SoupMC já está na lista de servidores.
+4. Clique em **Jogar**. O SoupMC já está na lista de servidores.
 -# Para usar Iris ou Dynamic FPS, ative na aba de mods da instância.
 
 ## Prism Launcher / MultiMC
@@ -211,7 +211,7 @@ O Fabric Loader está velho. O pacote pede **0.20.1 ou mais novo**.
 3. No Amethyst, veja o aviso do Sodium na seção dele.
 
 **O pacote de texturas do servidor não carrega**
-- Na lista de servidores, selecione a SoupMC → **Editar** → **Pacotes de recursos do servidor: Ativado**. Entre de novo e aceite o download.
+- Na lista de servidores, selecione o SoupMC → **Editar** → **Pacotes de recursos do servidor: Ativado**. Entre de novo e aceite o download.
 - No celular, packs muito pesados passam do limite da placa de vídeo. Teste sem outros resource packs ativos e com distância de renderização 6 a 8.
 
 **Tela de configuração da Polyfrost em branco (Right Shift)** no celular: os mods funcionam, só essa tela falha em alguns aparelhos.
