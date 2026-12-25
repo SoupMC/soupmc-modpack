@@ -1,4 +1,4 @@
-# SoupMC PvP: pacote de mods do cliente
+# SoupMC: pacote de mods do cliente
 
 **Português** · [Español](README.es.md) · [English](README.en.md)
 

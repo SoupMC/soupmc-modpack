@@ -1,7 +1,7 @@
 Guia de instalação para o Discord (PT-BR). Cada bloco entre as linhas `<!-- MSG n -->` é UMA mensagem do Discord. Copie só o conteúdo, sem a linha do marcador.
 
 <!-- MSG 1 -->
-# :crossed_swords: SoupMC PvP: pacote de mods do cliente
+# :crossed_swords: SoupMC: pacote de mods do cliente
 Os mods de HG do **1.8.9** no Minecraft **1.21.11**, prontos para jogar no SoupMC.
 
 **O que vem no pacote**
