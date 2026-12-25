@@ -5,7 +5,7 @@ Discord install guide (EN). Each block between `<!-- MSG n -->` lines is ONE Dis
 The HG mods from **1.8.9** on Minecraft **1.21.11**, ready to play on SoupMC.
 
 **What's in the pack**
-- **HG/PvP mods:** HitDelayFix, BetterDrop, Dropstack, FastChat, FastRecraft, Command Hotkeys, Perspective, CPS Display, DJTastyMod (FPS and coordinates), ArmorStatusHUD, StatusEffectHUD, Block Overlay, Waypoints, Nick Hider, Full Bright, Old Inventory, Fast Collect
+- **HG/PvP mods:** HitDelayFix, BetterDrop, Dropstack, FastChat, FastRecraft, Command Hotkeys, Perspective, CPS Display, DJTastyMod (FPS and coordinates), ArmorStatusHUD, StatusEffectHUD, Block Overlay, Waypoints, Nick Hider, Full Bright, Old Inventory, Fast Collect, Craft Predict, Smooth Packs
 - **Lunar-style scoreboard** (Sidebar Mod preconfigured) and **SoupMC in the server list**
 - **Polyfrost:** VanillaHUD, PolySprint, PolyTime, OverflowAnimations
 - **Performance:** Sodium, Lithium, ImmediatelyFast, FerriteCore, Entity Culling
