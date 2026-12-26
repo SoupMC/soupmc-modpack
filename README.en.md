@@ -28,6 +28,15 @@ The links below always download the newest version.
 >
 > SHA-256 hashes: [SHA256SUMS.txt](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SHA256SUMS.txt). Older versions: [Releases](https://github.com/SoupMC/soupmc-modpack/releases).
 
+### Minecraft 1.8.9 and 1.7.10 (PC, Forge)
+
+One pack for each version, with Forge, Java 8, the same HG/PvP mods, voice chat and automatic updates. The PvP textures for these versions come in a later update.
+
+| Version | Files | Guides |
+|---|---|---|
+| **1.8.9** | [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9.mrpack) · [CurseForge .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9-curseforge.zip) · [MultiMC .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9-multimc.zip) · [`mods` folder .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9.zip) | [install](guides/pc-1.8.en.md) · [keys and commands](guides/mods-1.8.en.md) · [problems](guides/troubleshooting-1.8.en.md) |
+| **1.7.10** | [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10.mrpack) · [CurseForge .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10-curseforge.zip) · [MultiMC .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10-multimc.zip) · [`mods` folder .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10.zip) | [install](guides/pc-1.7.en.md) · [keys and commands](guides/mods-1.7.en.md) · [problems](guides/troubleshooting-1.7.en.md) |
+
 ## Requirements
 
 - Minecraft **1.21.11** with **Fabric Loader 0.20.1** or newer (old loader = **"Incompatible mods"** screen)

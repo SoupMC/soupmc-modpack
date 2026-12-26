@@ -237,3 +237,13 @@ Open a ticket in <#1557124782942724217> with:
 3. A screenshot of the error.
 4. The **`latest.log`** (the file, not a screenshot).
 -# Don't paste the log in pieces in chat. Attach the file to the ticket.
+
+<!-- MSG 12 -->
+# :hourglass: Minecraft 1.8.9 and 1.7.10 (PC)
+There is a pack for each version, with **Forge**, the same HG/PvP mods, **voice chat** and automatic updates.
+- **1.8.9:** [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9.mrpack) · [CurseForge .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9-curseforge.zip) · [MultiMC .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9-multimc.zip) · [mods folder .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9.zip) · [guide](<https://github.com/SoupMC/soupmc-modpack/blob/main/guides/pc-1.8.en.md>)
+- **1.7.10:** [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10.mrpack) · [CurseForge .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10-curseforge.zip) · [MultiMC .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10-multimc.zip) · [mods folder .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10.zip) · [guide](<https://github.com/SoupMC/soupmc-modpack/blob/main/guides/pc-1.7.en.md>)
+1. **Paid account:** import the `.mrpack` in Prism, XMCL or the Modrinth App. It installs Forge, Java 8 and the mods.
+2. **Official launcher and others:** install the **Forge** of that version, use a **game folder just for it** and copy the `mods/` folder from the zip.
+3. Press **V** inside the server to pick your microphone.
+-# The PvP textures for these versions come in a later update. The voice chat is an unofficial build made by us: if something breaks, talk to SoupMC.
