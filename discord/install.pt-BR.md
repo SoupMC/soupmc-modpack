@@ -239,11 +239,11 @@ Abra um ticket em <#1557124782942724217> com:
 -# Não mande o log em pedaços no chat. Anexe o arquivo no ticket.
 
 <!-- MSG 12 -->
-# :hourglass: Minecraft 1.8.9 e 1.7.10 (PC)
-Há um pacote para cada versão, com **Forge**, os mesmos mods de HG/PvP, **chat de voz** e atualização automática.
-- **1.8.9:** [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9.mrpack) · [CurseForge .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9-curseforge.zip) · [MultiMC .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9-multimc.zip) · [pasta mods .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9.zip) · [guia](<https://github.com/SoupMC/soupmc-modpack/blob/main/guides/pc-1.8.pt-BR.md>)
-- **1.7.10:** [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10.mrpack) · [CurseForge .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10-curseforge.zip) · [MultiMC .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10-multimc.zip) · [pasta mods .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10.zip) · [guia](<https://github.com/SoupMC/soupmc-modpack/blob/main/guides/pc-1.7.pt-BR.md>)
-1. **Conta original:** importe o `.mrpack` no Prism, no XMCL ou no Modrinth App. Ele instala o Forge, o Java 8 e os mods.
-2. **Launcher oficial e outros:** instale o **Forge** da versão, use uma **pasta de jogo só para ela** e copie a pasta `mods/` do zip.
-3. Aperte **V** dentro do servidor para escolher o microfone.
--# As texturas de PvP dessas versões chegam em outra atualização. O chat de voz é uma versão não oficial, feita por nós: se der problema, fale com o SoupMC.
+# :hourglass: Outra versão: 26.3
+A recomendada é a **1.21.11**. A 26.3 tem os mesmos mods de HG/PvP e se atualiza sozinha.
+- PC [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3.mrpack) · [.zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3.zip) · Android [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3-Pojav.mrpack) · Lunar [.zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3-Lunar.zip)
+1. **PC, conta original:** importe o `.mrpack` no Prism, no XMCL ou no Modrinth App.
+2. **PC, launcher oficial e outros:** instale o Fabric, use uma **pasta de jogo só para a versão** e copie a pasta `mods/` do zip.
+3. **Android:** **Mojo** (LTW ou Zink) ou Zalith (MobileGlues).
+4. **Lunar:** arraste os `.jar` do zip para a lista de mods.
+-# As texturas são as mesmas da 1.21.11. No iPhone, use a 1.21.11.

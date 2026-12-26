@@ -28,14 +28,13 @@ The links below always download the newest version.
 >
 > SHA-256 hashes: [SHA256SUMS.txt](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SHA256SUMS.txt). Older versions: [Releases](https://github.com/SoupMC/soupmc-modpack/releases).
 
-### Minecraft 1.8.9 and 1.7.10 (PC, Forge)
+### Another Minecraft version: 26.3
 
-One pack for each version, with Forge, Java 8, the same HG/PvP mods, voice chat and automatic updates. The PvP textures for these versions come in a later update.
+We recommend **1.21.11**. 26.3 has the same HG/PvP mods and the same textures, uses Fabric and updates on its own too. On iPhone, use 1.21.11.
 
-| Version | Files | Guides |
-|---|---|---|
-| **1.8.9** | [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9.mrpack) · [CurseForge .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9-curseforge.zip) · [MultiMC .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9-multimc.zip) · [`mods` folder .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.8.9.zip) | [install](guides/pc-1.8.en.md) · [keys and commands](guides/mods-1.8.en.md) · [problems](guides/troubleshooting-1.8.en.md) |
-| **1.7.10** | [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10.mrpack) · [CurseForge .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10-curseforge.zip) · [MultiMC .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10-multimc.zip) · [`mods` folder .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC1.7.10.zip) | [install](guides/pc-1.7.en.md) · [keys and commands](guides/mods-1.7.en.md) · [problems](guides/troubleshooting-1.7.en.md) |
+| Version | PC | Android | Lunar | Guides |
+|---|---|---|---|---|
+| **26.3** | [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3.mrpack) · [CurseForge .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3-curseforge.zip) · [MultiMC .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3-multimc.zip) · [`mods` folder .zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3.zip) | [.mrpack](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3-Pojav.mrpack) · [.zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3-Pojav.zip) | [.zip](https://github.com/SoupMC/soupmc-modpack/releases/latest/download/SoupMC-MC26.3-Lunar.zip) | [PC](guides/pc-26.3.en.md) · [Android](guides/pojav-26.3.en.md) · [Lunar](guides/lunar-26.3.en.md) · [mods](guides/mods-26.3.en.md) · [problems](guides/troubleshooting-26.3.en.md) |
 
 ## Requirements
 
